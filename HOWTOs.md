@@ -1,5 +1,4 @@
-### Manual Steps to Create a 3-NIC 
-
+### Manual Steps to Create a 3-NIC F5 BIG-IP Device
 1. Grab image from the Azure marketplace and deploy the VM. 
 2. Disable the 1-nic autoconfiguration feature.
 >`modify sys db provision.1nicautoconfig value disable`
