@@ -13,7 +13,7 @@ Create an Azure load balancer with the following settings:
 
 **The following steps are all done on the BIG-IP device.**
 
-Create a virtual server on the BIG-IP listening on its self ip to indicate to the the Azure load balancer that the device is active.
+Create a standard virtual server on the self ip to indicate to the the Azure load balancer that the device is active.
 
 `create ltm virtual _cloud_lb_probe_listener_ destination 10.4.2.10:694 source 168.63.129.16/32 ip-protocol tcp`
 
