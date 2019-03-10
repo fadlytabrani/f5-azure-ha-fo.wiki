@@ -22,7 +22,7 @@ Create a virtual servers with the same address as the public frontend ip(1.1.1.1
 ## How Does it Work?
 
 1. The Azure load balancer is a [transparent device](https://docs.microsoft.com/en-us/azure/load-balancer/load-balancer-overview). It is essentially a "packet sprayer" and determines its target(nic) based on health probe checks.
-2. The BIG-IP receives the packet on a VLAN where a selfip has been configured with a virtual server with the same destination address configured, thus it responds. 
+2. The BIG-IP receives the packet on a VLAN where a selfip has been configured with a virtual server of the same public destination address, thus it responds.
 
 ## Where Do You Go From Here?
 
