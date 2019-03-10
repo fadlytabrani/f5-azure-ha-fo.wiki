@@ -11,7 +11,7 @@ Create an Azure load balancer with the following settings:
  * a TCP health probe at port 694,
  * a load balancing rule with the above, at port 80 with floating ip enabled.
 
-**The following steps are all done on the BIG-IP device.**
+**The next steps are all done on the BIG-IP device.**
 
 Create a standard virtual server on the self ip to indicate to the the Azure load balancer that the device is active.
 
