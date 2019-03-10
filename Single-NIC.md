@@ -3,7 +3,7 @@
 Choose your flavor of F5 BIG-IP from the Azure marketplace and deploy it normally using the deployment wizard. 
 
 Create an Azure load balancer with the following settings:
-* A public frontend IP configuration (1.1.1.1 for example),
+* A public frontend IP configuration for the web service (1.1.1.1 for example),
 * a backend pool with the F5 Self IP (10.4.2.10) as a member,
 * a TCP health probe at port 694,
 * a load balancing rule with the above, at port 80 with floating ip enabled.
@@ -11,7 +11,6 @@ Create an Azure load balancer with the following settings:
 Configure the following on the F5 device.
 Create a vip on self ip to listen to the Azure load balancer probes.
 `create ltm virtual _cloud_lb_probe_listener_ destination 10.4.2.10:694 source 168.63.129.16/32 ip-protocol tcp`
-
 
 
 
