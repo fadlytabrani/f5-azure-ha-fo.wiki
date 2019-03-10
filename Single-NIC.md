@@ -3,17 +3,18 @@
 
 ## Deployment
 
- 1. Choose your flavor of BIG-IP from the Azure marketplace and deploy it normally using the deployment wizard. 
+Choose your flavor of BIG-IP from the Azure marketplace and deploy it normally using the deployment wizard. 
  
- 2. Create an Azure load balancer with the following settings:
-
+Create an Azure load balancer with the following settings:
  * A public frontend IP configuration for the web service (1.1.1.1 for example),
  * a backend pool with the BIG-IP self ip (10.4.2.10) as a member,
  * a TCP health probe at port 694,
  * a load balancing rule with the above, at port 80 with floating ip enabled.
 
- 3. Create a virtual server on the BIG-IP listening on its self ip. Its state will indicate to the the Azure load balancer that the device is active.
+The following steps are all done on the BIG-IP device.
 
->`create ltm virtual _cloud_lb_probe_listener_ destination 10.4.2.10:694 source 168.63.129.16/32 ip-protocol tcp`
+Create a virtual server on the BIG-IP listening on its self ip to indicate to the the Azure load balancer that the device is active.
 
- 4. Create virtual servers with the same address as the public frontend ip (1.1.1.1) of the Azure load balancer. Assign the web servers as a pool and the BIG-IP should respond accordingly.
+`create ltm virtual _cloud_lb_probe_listener_ destination 10.4.2.10:694 source 168.63.129.16/32 ip-protocol tcp`
+
+Create a virtual servers with the same address as the public frontend ip (1.1.1.1) of the Azure load balancer. Assign the web servers as a pool and the BIG-IP should respond accordingly.
