@@ -10,6 +10,7 @@ Create an Azure load balancer with the following settings:
 
 Configure the following on the F5 device.
 Create a vip on self ip to listen to the Azure load balancer probes.
+
 `create ltm virtual _cloud_lb_probe_listener_ destination 10.4.2.10:694 source 168.63.129.16/32 ip-protocol tcp`
 
 
