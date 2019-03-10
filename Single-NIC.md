@@ -1,0 +1,1 @@
+Choose your flavor of F5 BIG-IP from the Azure marketplace and deploy it normally using the deployment wizard. 
