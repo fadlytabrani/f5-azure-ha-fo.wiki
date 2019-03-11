@@ -1,5 +1,6 @@
 ## Topology
-This is a progression from the [Active Standby HA FO 1 NIC](https://github.com/fadlytabrani/f5-azure-ha-fo/wiki/Active-Standby-HA-FO-1-NIC). There are no changes to the topology.
+![Topology](https://user-images.githubusercontent.com/1628412/54095065-eb46ab80-43f0-11e9-886d-c08d1aacd956.png)
+This is a progression from the [Active Standby HA FO 1 NIC](https://github.com/fadlytabrani/f5-azure-ha-fo/wiki/Active-Standby-HA-FO-1-NIC). There are no changes to the topology, just configuration settings.
 
 ## Deployment
 Modify the virtual address(1.1.1.1) object disable ARP and enable spanning.
