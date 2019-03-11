@@ -1,5 +1,5 @@
 ## Topology
-![Topology](https://user-images.githubusercontent.com/1628412/54088112-017b4a00-43a6-11e9-82ca-83760d1cf6b2.png)
+![Topology](https://user-images.githubusercontent.com/1628412/54094473-ed0e7000-43ec-11e9-84b7-c99996adc44b.png)
 
 ## Deployment
 
