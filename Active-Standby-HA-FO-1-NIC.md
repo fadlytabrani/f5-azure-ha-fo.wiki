@@ -1,6 +1,6 @@
 ## Topology
 ![Topology](https://user-images.githubusercontent.com/1628412/54095065-eb46ab80-43f0-11e9-886d-c08d1aacd956.png)
-This is a progression from the [Standalone Device 1 NIC](https://github.com/fadlytabrani/f5-azure-ha-fo/wiki/Standalone-Device-1-NIC). Changes are highlighted in red in the topology diagram.
+This is a progression from [Standalone Device 1 NIC](https://github.com/fadlytabrani/f5-azure-ha-fo/wiki/Standalone-Device-1-NIC). Changes are highlighted in red in the topology diagram.
 
 ## Deployment
 Create another instance of a BIP-IP device from the Azure marketplace the with similar specifications as the first one. 
