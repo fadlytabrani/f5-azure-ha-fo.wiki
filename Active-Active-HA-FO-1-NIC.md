@@ -21,7 +21,7 @@ To explain further, the following are sample settings configured for a 3 device 
 | traffic-group-2  | bigip1.azurelabs  |
 | traffic-group-3  | bigip2.azurelabs  |
 
-Once you have assigned the traffic groups. All the BIG-IP devices in the cluster will transition to an active state. The upstream Azure load balancer will now route packets to every BIG-IP device in the group in a round-robin fashion. This is now a good time to re-configure the Azure load balancer with persistence settings. 
+Once you have assigned the traffic groups, all the BIG-IP devices in the device group will transition to an active state. The upstream Azure load balancer will now route packets to every BIG-IP device in the group in a round-robin fashion. This is now a good time to re-configure the Azure load balancer with persistence settings. 
 
 ## How Does it Work?
 TODO
