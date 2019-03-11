@@ -25,5 +25,6 @@ Create a virtual server with the same address as the public frontend ip(1.1.1.1)
 2. The BIG-IP receives the packet on a VLAN where a selfip has been configured with a virtual server of the same public destination address, thus it responds.
 
 ## Where Do You Go From Here?
-
 This design supports as many public IPs as the Azure load balancer supports, [600](https://docs.microsoft.com/en-us/azure/azure-subscription-service-limits) at the time of writing. Use the same steps above to configure them and virtual servers on the BIG-IP.
+
+If you need to provide internal services, deploy an internal Azure load balancer instead. It works the same, the only difference is a private frontend ip.
