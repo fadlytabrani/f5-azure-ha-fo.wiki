@@ -38,3 +38,5 @@ TODO
 
 ## Where Do You Go From Here?
 TODO
+
+Extend the deployment, [Active Active HA FO 1 NIC](https://github.com/fadlytabrani/f5-azure-ha-fo/wiki/Active-Active-HA-FO-1-NIC)
