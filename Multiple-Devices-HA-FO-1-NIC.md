@@ -26,7 +26,7 @@ Change db variables on to ensure configsync features work on 1-nic devices.
 	# Allows the managment ip address to be used for configsync. K17427:
     tmsh modify sys db configsync.allowmanagement value enable
 
-Configure the DSC and cluster the devices in a sync and fail-over device group. Configuration is similar with [traditional setups](https://support.f5.com/kb/en-us/products/big-ip_ltm/manuals/product/big-ip-device-service-clustering-administration-14-1-0.html) with the following differences:
+Configure the DSC, cluster the devices in a sync and fail-over device group. Configuration is similar with [traditional setups](https://support.f5.com/kb/en-us/products/big-ip_ltm/manuals/product/big-ip-device-service-clustering-administration-14-1-0.html) with the following differences:
  - The management ip address will be used for configsync and failover.
  - Multicast is not supported, due to cloud fabric [limitation](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-faq). 
  - Mirroring is not supported on a management ip address. 
