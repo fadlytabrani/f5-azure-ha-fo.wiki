@@ -29,4 +29,4 @@ This design supports as many public IPs as the Azure load balancer supports, [60
 
 If you need to provide internal services, deploy an internal Azure load balancer instead. It works the same, the only difference is a private frontend ip.
 
-Extend the deployment, [Multiple Device HA, 1 NIC](https://github.com/fadlytabrani/f5-azure-ha-fo/wiki/Multiple-Devices-HA-1-NIC)
+Extend the deployment, [Multiple Device HA FO 1 NIC](https://github.com/fadlytabrani/f5-azure-ha-fo/wiki/Multiple-Devices-HA-FO-1-NIC)
