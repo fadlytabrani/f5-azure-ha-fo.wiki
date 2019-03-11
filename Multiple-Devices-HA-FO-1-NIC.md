@@ -3,7 +3,38 @@
 This is a progression from the [Standalone Device 1 NIC](https://github.com/fadlytabrani/f5-azure-ha-fo/wiki/Standalone-Device-1-NIC). Changes are highlighted in red in the topology diagram.
 
 ## Deployment
+Create another instance of a BIP-IP device from the Azure marketplace the with similar specifications as the first one. 
+ - The management/self ip(10.4.2.11) must be in the same subnet,
+ - Create the _cloud_lb_probe_listener_ virtual server on its selfip.
+
+ Modify the Azure load balancer with the following settings:
+ - Add the self ip(10.4.2.11) of the second device to the backend pool.
+
+At this point, 50% of requests for the service(1.1.1.1) will fail as the Azure load balancer is forwarding requests in a round-robin fashion to both BIG-IPs. The 2 devices are now in "Active/Active" without any syncing and not aware of each other. The second BIG-IP has no virtual servers configured to respond to requests thus the failures. 
+
+**The next steps are all done on both BIG-IP devices.**
+
+Install the fail-over event scripts on both BIG-IP devices. 
+
+    # bash
+    echo tmsh modify ltm virtual _cloud_lb_probe_listener_ enabled>>/config/failover/active
+    echo tmsh modify ltm virtual _cloud_lb_probe_listener_ disabled>>/config/failover/standby
+    
+Change db variables on to ensure configsync features work on 1-nic devices.
+
+    # bash
+	# Allows the managment ip address to be used for configsync. K17427:
+    tmsh modify sys db configsync.allowmanagement value enable
+
+Configure the DSC and cluster the devices in a sync and fail-over device group. Configuration is similar with [traditional setups](https://support.f5.com/kb/en-us/products/big-ip_ltm/manuals/product/big-ip-device-service-clustering-administration-14-1-0.html) with the following differences:
+ - The management ip address will be used for configsync and failover.
+ - Multicast is not supported, due to cloud fabric [limitation](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-faq). 
+ - Mirroring is not supported on a management ip address. 
+ 
+ Once you have configured the device group, the devices should be configured as an Active/Standby pair. 
 
 ## How Does it Work?
+TODO
 
 ## Where Do You Go From Here?
+TODO
