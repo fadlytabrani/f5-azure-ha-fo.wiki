@@ -15,7 +15,8 @@ Create an Azure load balancer with the following settings:
 
 Create a standard virtual server on the selfip to indicate to the the Azure load balancer that the device is active.
 
-`create ltm virtual _cloud_lb_probe_listener_ destination 10.4.2.10:694 source 168.63.129.16/32 ip-protocol tcp`
+    # bash
+	tmsh create ltm virtual _cloud_lb_probe_listener_ destination 10.4.2.10:694 source 168.63.129.16/32 ip-protocol tcp
 
 Create a virtual server with the same address as the public frontend ip(1.1.1.1) of the Azure load balancer. Assign the web servers as a pool and the BIG-IP should respond accordingly.
 
