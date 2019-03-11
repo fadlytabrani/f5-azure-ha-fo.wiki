@@ -19,6 +19,7 @@ Install the fail-over event scripts on both BIG-IP devices.
     # bash
     echo tmsh modify ltm virtual _cloud_lb_probe_listener_ enabled>>/config/failover/active
     echo tmsh modify ltm virtual _cloud_lb_probe_listener_ disabled>>/config/failover/standby
+    echo /config/failover/standby>>/config/startup
     
 Change db variables on to ensure configsync features work on 1-nic devices.
 
