@@ -23,8 +23,8 @@ Install the fail-over event scripts on both BIG-IP devices.
 Change db variables on to ensure configsync features work on 1-nic devices.
 
     # bash
-	# Allows the managment ip address to be used for configsync. K17427:
-    tmsh modify sys db configsync.allowmanagement value enable
+    tmsh modify sys db provision.1nic value forced_enable
+    tmsh  modify sys db provision.1nicautoconfig value disable
 
 Configure the DSC, cluster the devices in a sync and fail-over device group. Configuration is similar with [traditional setups](https://support.f5.com/kb/en-us/products/big-ip_ltm/manuals/product/big-ip-device-service-clustering-administration-14-1-0.html) with the following differences:
  - The management ip address will be used for configsync and failover.
