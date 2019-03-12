@@ -3,7 +3,7 @@
 This is a progression from [Standalone Device 1 NIC](https://github.com/fadlytabrani/f5-azure-ha-fo/wiki/Standalone-Device-1-NIC). Changes are highlighted in red in the topology diagram.
 
 ## Deployment
-Create another instance of a BIP-IP device from the Azure marketplace the with similar specifications as the first one. 
+Create another instance of a BIP-IP device from the Azure marketplace with similar specifications as the first one. 
  - The management/self ip(10.4.2.11) must be in the same subnet,
  - Create the _cloud_lb_probe_listener_ virtual server on its selfip.
 
