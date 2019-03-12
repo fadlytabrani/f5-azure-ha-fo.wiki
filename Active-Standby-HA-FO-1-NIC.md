@@ -40,7 +40,7 @@ The failover event scripts toggles the state of the _cloud_lb_probe_listener_ vi
  - The virtual server is enabled when the device is transitioning to an active state, 
  - And disabled when the device is transitioning to a standby state
 
-This behaviour will in turn indicate to the upstream Azure load balancer which device is able to respond to traffic.
+This behaviour will in turn indicate to the upstream Azure load balancer which BIG-IP device is able to respond to requests.
 
 ## Where Do You Go From Here?
 TODO
