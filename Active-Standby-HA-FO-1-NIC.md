@@ -35,7 +35,10 @@ Configure the DSC, cluster the devices in a sync and fail-over device group. Con
  Once you have configured the device group, the devices should be configured as an Active/Standby pair. 
 
 ## How Does it Work?
-TODO
+The failover event scripts toggles the state of the _cloud_lb_probe_listener_ virtual server: 
+ - The virtual server is enabled when the device is transitioning to an active state, 
+ - And disabled when the device is transitioning to a standby state
+This behaviour will in turn indicate to the upstream Azure load balancer which device is able to respond to traffic.
 
 ## Where Do You Go From Here?
 TODO
